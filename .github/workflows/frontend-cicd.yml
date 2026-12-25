@@ -16,7 +16,7 @@ permissions:
   contents: read
 
 env:
-  DOCKER_IMAGE: sresrinivas/eshop-frontend
+  DOCKER_IMAGE: cicdcontainer/eshop-frontend
 
 jobs:
 
